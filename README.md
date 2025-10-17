@@ -18,7 +18,3 @@ The game continues until the computer gets the right number.
    - If the guess was **too high**, it lowers the upper limit.
    - If the guess was **too low**, it raises the lower limit.
 4. When you type **correct**, the program ends and shows how many guesses it took.
-
-
-
-# guessing-game-two
